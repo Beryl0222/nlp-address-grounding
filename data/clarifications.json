@@ -1,0 +1,14 @@
+[
+  {
+    "id": "c-a",
+    "observation": "obs-a",
+    "text": "我说的是沿东桥路那个旧水厂，二号门还在。",
+    "scope": "landmark"
+  },
+  {
+    "id": "c-b",
+    "observation": "obs-b",
+    "text": "不是一号，是一号的西边那口。",
+    "scope": "facility"
+  }
+]

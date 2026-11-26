@@ -1,0 +1,201 @@
+[
+  {
+    "id": "road-east",
+    "kind": "road",
+    "names": [
+      "东桥路"
+    ],
+    "valid_from": "2020-01-01",
+    "valid_to": null,
+    "line": [
+      [
+        0,
+        0
+      ],
+      [
+        100,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "old-plant",
+    "kind": "parcel",
+    "names": [
+      "原水厂",
+      "东桥水厂"
+    ],
+    "valid_from": "2010-01-01",
+    "valid_to": "2025-01-01",
+    "polygon": [
+      [
+        20,
+        10
+      ],
+      [
+        60,
+        10
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        20,
+        40
+      ]
+    ]
+  },
+  {
+    "id": "yard-a",
+    "kind": "parcel",
+    "names": [
+      "东桥园区",
+      "水厂东区"
+    ],
+    "valid_from": "2025-01-01",
+    "valid_to": null,
+    "polygon": [
+      [
+        40,
+        10
+      ],
+      [
+        60,
+        10
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        40,
+        40
+      ]
+    ]
+  },
+  {
+    "id": "yard-b",
+    "kind": "parcel",
+    "names": [
+      "水厂西区"
+    ],
+    "valid_from": "2025-01-01",
+    "valid_to": null,
+    "polygon": [
+      [
+        20,
+        10
+      ],
+      [
+        40,
+        10
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        20,
+        40
+      ]
+    ]
+  },
+  {
+    "id": "gate-2",
+    "kind": "gate",
+    "names": [
+      "二号门"
+    ],
+    "parent": "yard-a",
+    "point": [
+      45,
+      10
+    ],
+    "valid_from": "2025-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "well-a",
+    "kind": "well",
+    "names": [
+      "二号井"
+    ],
+    "parent": "yard-a",
+    "point": [
+      45,
+      20
+    ],
+    "valid_from": "2025-01-01",
+    "valid_to": "2026-11-01"
+  },
+  {
+    "id": "well-a",
+    "kind": "well",
+    "names": [
+      "五号井"
+    ],
+    "parent": "yard-a",
+    "point": [
+      45,
+      20
+    ],
+    "valid_from": "2026-11-01",
+    "valid_to": null
+  },
+  {
+    "id": "well-b",
+    "kind": "well",
+    "names": [
+      "一号井"
+    ],
+    "parent": "yard-a",
+    "point": [
+      50,
+      20
+    ],
+    "valid_from": "2025-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "well-c",
+    "kind": "well",
+    "names": [
+      "二号井"
+    ],
+    "parent": "yard-b",
+    "point": [
+      25,
+      20
+    ],
+    "valid_from": "2025-01-01",
+    "valid_to": null
+  },
+  {
+    "id": "plant-other",
+    "kind": "parcel",
+    "names": [
+      "东桥水厂"
+    ],
+    "valid_from": "2025-01-01",
+    "valid_to": null,
+    "polygon": [
+      [
+        200,
+        10
+      ],
+      [
+        220,
+        10
+      ],
+      [
+        220,
+        40
+      ],
+      [
+        200,
+        40
+      ]
+    ]
+  }
+]
